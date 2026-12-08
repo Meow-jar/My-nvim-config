@@ -25,3 +25,8 @@ vim.keymap.set('n', 'H', 'h', { noremap = true })
 vim.keymap.set('o', 'H', 'h', { noremap = true })
 vim.keymap.set('v', 'H', 'h', { noremap = true })
 
+vim.filetype.add({
+  extension = {
+    tpp = "cpp",
+  },
+})
